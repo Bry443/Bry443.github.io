@@ -16,10 +16,7 @@ jobs:
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          # To install LaTeX to build PDF book 
-          tinytex: true 
-      
+
       # Comment out the below section if you are not using python
       - name: Install Python and Dependencies
         uses: actions/setup-python@v5.3.0
@@ -43,6 +40,11 @@ jobs:
       #       any::tidyverse
       #       any::knitr
       #       any::DT
+
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y texlive-xetex
 
       - name: Render resume.qmd to PDF
         run: quarto render resume.qmd --to pdf
