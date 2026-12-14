@@ -1,91 +1,64 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Brycen Taylor's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Brycen Taylor
+Software Developer, Game Designer, BYU-Idaho Student.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="https://www.linkedin.com/in/brycen-taylor1">LinkedIn</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+| <a href="https://Bry443.github.io/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Third-year college student pursuing my bachelor’s degree in computer science at Brigham Young University–Idaho. I'm looking for internships in Software Development but and anything in the field of Video Game Design.
 
-### Specialized in
+### Skills
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Python, C#, HTML, JavaScript, VSCode, Unity, Godot Game Engine, Collaboration, Problem Solving, Time-Management
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+`Expected Graduation: July, 2028`
+__Bachelors in Computer Science__
+- Brigham Young University, Rexburg, ID
 
 
+## Work Experience
 
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`May 2022 - Aug 2023`
+__Cook__, Panda Express. Rexburg, ID.
+- Worked efficiently in a fast-paced environment during rushes of 100-200 customers per hour.
+- Selected for Main Cook in recognition of experience and consistent performance.
+- Prepared food with strict attention to recipes and methods for consistency.
+- Adapted quickly to new jobs of varying priorities.
 
 
-## Occupation
+`Sep 2021 - Dec 2021`
+__Mail Processing Associate__, The Occasions Group.	Rexburg, ID.
+- Inspected mail for accuracy and quality before sending shipments.
+- Completed daily product line goals in high volumes of typically 300-400 parcels a day.
+- Maintained a clean, safe, and organized work area for a production line.
 
-`1600`
-__Royal Mint__, London
+`Sep 2020 - Jun 2021`
+__Cook__, Chick-fil-A. Bartlesville, OK.
+- Learned multiple kitchen jobs, providing work flexibility during management changes.
+- Prepared 40+ premade meals while attending ongoing orders and clean checks.
+- Reduced delays by communicating with team members during busy periods.
 
-- Warden
-- Minted coins
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+### Leadership Activities
 
+`Jun 2024 - Jun 2026`
+__Full-Time Missionary__, The Church of Jesus Christ of Latter-Day Saints. Adelaide, SA, Australia.
+- Led teams of 4–26 members in organizing and completing community service and social projects.
+- Developed leadership, communication, and conflict-resolution skills while mentoring team members.
+- Demonstrated self-discipline, resilience, and professionalism while working independently and cooperatively.
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
